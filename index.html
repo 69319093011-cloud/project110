@@ -1,0 +1,260 @@
+
+<!DOCTYPE html>
+<html lang="th" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nithikorn - Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Kanit', 'sans-serif'],
+                    },
+                    colors: {
+                        // กำหนดโทนสีน้ำเงินเข้มตามที่ต้องการ
+                        primary: '#1e3a8a', // blue-900
+                        secondary: '#1e40af', // blue-800
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-primary selection:text-white">
+
+    <nav class="fixed w-full bg-white/90 backdrop-blur-md shadow-sm z-50 border-b border-slate-200">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+            <a href="#hero" class="text-2xl font-bold text-primary">Nithikorn.</a>
+            <div class="hidden md:flex space-x-8 font-medium">
+                <a href="#skills" class="text-slate-600 hover:text-primary transition">ทักษะ</a>
+                <a href="#experience" class="text-slate-600 hover:text-primary transition">ประสบการณ์</a>
+                <a href="#portfolio" class="text-slate-600 hover:text-primary transition">ผลงาน</a>
+                <a href="#contact" class="text-slate-600 hover:text-primary transition">ติดต่อฉัน</a>
+            </div>
+        </div>
+    </nav>
+
+    <section id="hero" class="pt-32 pb-20 md:pt-48 md:pb-32 px-4 max-w-6xl mx-auto flex flex-col-reverse md:flex-row items-center gap-12 min-h-screen">
+        <div class="flex-1 text-center md:text-left">
+            <h2 class="text-xl text-primary font-semibold mb-2">สวัสดีครับ, ผมชื่อ</h2>
+            <h1 class="text-5xl md:text-6xl font-bold text-slate-900 mb-4">Nithikorn</h1>
+            <h3 class="text-2xl text-slate-600 mb-6 font-medium">Web Developer / IT Student</h3>
+            <p class="text-slate-600 mb-8 max-w-lg mx-auto md:mx-0 leading-relaxed">
+                มีความสนใจในการพัฒนาเว็บไซต์และเทคโนโลยีใหม่ๆ มุ่งมั่นที่จะสร้างสรรค์ผลงานที่ตอบโจทย์ผู้ใช้งานด้วยการเขียนโค้ดที่สะอาดและดีไซน์ที่ทันสมัย พร้อมเรียนรู้และพัฒนาตัวเองอยู่เสมอ
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center md:justify-start gap-4">
+                <a href="#portfolio" class="bg-primary hover:bg-secondary text-white px-8 py-3 rounded-full font-medium transition shadow-lg shadow-primary/30 text-center">
+                    <i class="fa-solid fa-briefcase mr-2"></i> ดูผลงานของฉัน
+                </a>
+                <a href="#" class="border-2 border-primary text-primary hover:bg-primary hover:text-white px-8 py-3 rounded-full font-medium transition text-center">
+                    <i class="fa-solid fa-download mr-2"></i> โหลด CV
+                </a>
+            </div>
+        </div>
+        <div class="flex-1 flex justify-center md:justify-end">
+            <div class="relative">
+                <div class="absolute inset-0 bg-primary rounded-full blur-2xl opacity-20 translate-y-4"></div>
+                <img src="profile_picture.png.jpg" 
+                     alt="Nithikorn Profile" 
+                     class="relative w-64 h-64 md:w-80 md:h-80 object-cover rounded-full border-8 border-white shadow-2xl">
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold text-slate-900 mb-4">ทักษะความสามารถ</h2>
+            <div class="w-20 h-1 bg-primary mx-auto mb-12 rounded"></div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 max-w-4xl mx-auto text-left">
+                <div>
+                    <h3 class="text-xl font-semibold mb-6 text-primary"><i class="fa-solid fa-code mr-2"></i> Programming & Tools</h3>
+                    <div class="space-y-4">
+                        <div>
+                            <div class="flex justify-between mb-1"><span class="font-medium text-slate-700">HTML / CSS</span><span>90%</span></div>
+                            <div class="w-full bg-slate-200 rounded-full h-2.5"><div class="bg-primary h-2.5 rounded-full" style="width: 90%"></div></div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-1"><span class="font-medium text-slate-700">JavaScript</span><span>75%</span></div>
+                            <div class="w-full bg-slate-200 rounded-full h-2.5"><div class="bg-primary h-2.5 rounded-full" style="width: 75%"></div></div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-1"><span class="font-medium text-slate-700">React & Tailwind</span><span>70%</span></div>
+                            <div class="w-full bg-slate-200 rounded-full h-2.5"><div class="bg-primary h-2.5 rounded-full" style="width: 70%"></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 class="text-xl font-semibold mb-6 text-primary"><i class="fa-solid fa-users mr-2"></i> Soft Skills</h3>
+                    <div class="flex flex-wrap gap-3">
+                        <span class="bg-slate-100 border border-slate-200 text-slate-700 px-5 py-2 rounded-lg font-medium shadow-sm">Problem Solving</span>
+                        <span class="bg-slate-100 border border-slate-200 text-slate-700 px-5 py-2 rounded-lg font-medium shadow-sm">Teamwork</span>
+                        <span class="bg-slate-100 border border-slate-200 text-slate-700 px-5 py-2 rounded-lg font-medium shadow-sm">Adaptability</span>
+                        <span class="bg-slate-100 border border-slate-200 text-slate-700 px-5 py-2 rounded-lg font-medium shadow-sm">Time Management</span>
+                        <span class="bg-slate-100 border border-slate-200 text-slate-700 px-5 py-2 rounded-lg font-medium shadow-sm">Continuous Learning</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="py-20 bg-slate-50">
+        <div class="max-w-4xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-slate-900 mb-4 text-center">ประวัติและการศึกษา</h2>
+            <div class="w-20 h-1 bg-primary mx-auto mb-16 rounded"></div>
+
+            <div class="relative border-l-2 border-primary ml-4 md:ml-0 md:pl-0 pl-6 space-y-12">
+                
+                <div class="relative md:flex md:items-baseline md:gap-8">
+                    <div class="absolute -left-[33px] md:-left-[9px] top-1 w-4 h-4 rounded-full bg-primary ring-4 ring-white"></div>
+                    <div class="md:w-1/4 text-primary font-bold mb-2 md:mb-0 md:text-right">ปัจจุบัน</div>
+                    <div class="md:w-3/4 bg-white p-6 rounded-xl shadow-md border-t-4 border-primary">
+                        <h3 class="text-xl font-bold text-slate-900">กำลังศึกษา</h3>
+                        <h4 class="text-slate-500 mb-2">สาขาเทคโนโลยีสารสนเทศ (หรืออื่นๆ)</h4>
+                        <p class="text-slate-600">มุ่งเน้นการศึกษาด้านการพัฒนาโปรแกรมและการจัดการระบบเครือข่าย ทำโปรเจกต์เกี่ยวกับการสร้างเว็บแอปพลิเคชัน</p>
+                    </div>
+                </div>
+
+                <div class="relative md:flex md:items-baseline md:gap-8">
+                    <div class="absolute -left-[33px] md:-left-[9px] top-1 w-4 h-4 rounded-full bg-slate-400 ring-4 ring-white"></div>
+                    <div class="md:w-1/4 text-slate-500 font-bold mb-2 md:mb-0 md:text-right">ปี 202X - 202X</div>
+                    <div class="md:w-3/4 bg-white p-6 rounded-xl shadow-sm border border-slate-100">
+                        <h3 class="text-xl font-bold text-slate-900">นักศึกษาฝึกงาน (Internship)</h3>
+                        <h4 class="text-slate-500 mb-2">บริษัท ตัวอย่าง จำกัด</h4>
+                        <p class="text-slate-600">ช่วยทีมพัฒนาระบบหลังบ้าน (Back-office) และปรับปรุงหน้าตาเว็บไซต์ (UI) ให้รองรับการใช้งานบนมือถือมากขึ้น</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-slate-900 mb-4 text-center">ผลงานที่ผ่านมา</h2>
+            <div class="w-20 h-1 bg-primary mx-auto mb-12 rounded"></div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:-translate-y-2 transition duration-300 border border-slate-100 group flex flex-col">
+                    <div class="h-48 bg-slate-200 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Project 1" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                        <h3 class="text-xl font-bold text-primary mb-2">ระบบจัดการคลังสินค้า</h3>
+                        <p class="text-slate-600 mb-6 flex-grow">เว็บแอปพลิเคชันสำหรับจัดการสต๊อกสินค้า สร้างด้วย HTML, CSS และ JavaScript ช่วยให้การค้นหาข้อมูลรวดเร็วขึ้น</p>
+                        <a href="#" class="block w-full text-center bg-slate-100 hover:bg-primary hover:text-white text-primary font-medium py-2 rounded-lg transition">
+                            ดูรายละเอียด <i class="fa-solid fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:-translate-y-2 transition duration-300 border border-slate-100 group flex flex-col">
+                    <div class="h-48 bg-slate-200 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Project 2" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                        <h3 class="text-xl font-bold text-primary mb-2">Landing Page ร้านกาแฟ</h3>
+                        <p class="text-slate-600 mb-6 flex-grow">ออกแบบและเขียนโค้ดหน้าเว็บไซต์ร้านกาแฟ เน้นดีไซน์ที่สะอาดตา และ Responsive ใช้ Tailwind CSS ในการจัดโครงสร้าง</p>
+                        <a href="#" class="block w-full text-center bg-slate-100 hover:bg-primary hover:text-white text-primary font-medium py-2 rounded-lg transition">
+                            ดูรายละเอียด <i class="fa-solid fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:-translate-y-2 transition duration-300 border border-slate-100 group flex flex-col">
+                    <div class="h-48 bg-slate-200 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1522542550221-31fd19575a2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Project 3" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                        <h3 class="text-xl font-bold text-primary mb-2">แอปพลิเคชันจดบันทึก</h3>
+                        <p class="text-slate-600 mb-6 flex-grow">Mini Project สมัยเรียน สำหรับจดบันทึก To-Do List โดยมีฟังก์ชันเพิ่ม ลบ และแก้ไขข้อมูลพื้นฐาน</p>
+                        <a href="#" class="block w-full text-center bg-slate-100 hover:bg-primary hover:text-white text-primary font-medium py-2 rounded-lg transition">
+                            ดูรายละเอียด <i class="fa-solid fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-20 bg-primary text-white">
+        <div class="max-w-4xl mx-auto px-4">
+            <h2 class="text-3xl font-bold mb-4 text-center">ติดต่อฉัน</h2>
+            <div class="w-20 h-1 bg-white/50 mx-auto mb-10 rounded"></div>
+            
+            <p class="text-center text-blue-100 mb-12">หากสนใจร่วมงาน หรือมีข้อสงสัย สามารถกรอกฟอร์มด้านล่างหรือติดต่อผ่านช่องทางต่างๆ ได้เลยครับ</p>
+
+            <div class="grid md:grid-cols-5 gap-10">
+                <div class="md:col-span-2 space-y-6">
+                    <div class="flex items-start">
+                        <div class="bg-white/10 w-12 h-12 rounded-lg flex items-center justify-center mr-4 shrink-0">
+                            <i class="fa-solid fa-envelope text-xl"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-lg">อีเมล</h4>
+                            <p class="text-blue-100 break-all">69319093011@utc.ac.th</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <div class="bg-white/10 w-12 h-12 rounded-lg flex items-center justify-center mr-4 shrink-0">
+                            <i class="fa-solid fa-location-dot text-xl"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-lg">ที่อยู่</h4>
+                            <p class="text-blue-100">ประเทศไทย</p>
+                        </div>
+                    </div>
+                    
+                    <div class="pt-6">
+                        <h4 class="font-semibold text-lg mb-4">ช่องทางอื่นๆ</h4>
+                        <div class="flex space-x-4">
+                            <a href="mailto:69319093011@utc.ac.th" class="bg-white text-primary w-10 h-10 rounded-full flex items-center justify-center hover:bg-slate-200 transition" title="Email">
+                                <i class="fa-solid fa-envelope"></i>
+                            </a>
+                            <a href="#" class="bg-white text-primary w-10 h-10 rounded-full flex items-center justify-center hover:bg-slate-200 transition" title="LinkedIn">
+                                <i class="fa-brands fa-linkedin-in"></i>
+                            </a>
+                            <a href="#" class="bg-white text-primary w-10 h-10 rounded-full flex items-center justify-center hover:bg-slate-200 transition" title="GitHub">
+                                <i class="fa-brands fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="md:col-span-3">
+                    <form action="#" method="POST" class="bg-white p-8 rounded-2xl shadow-xl">
+                        <div class="mb-5">
+                            <label for="name" class="block text-sm font-medium text-slate-700 mb-2">ชื่อของคุณ</label>
+                            <input type="text" id="name" name="name" value="Nithikorn" class="w-full px-4 py-3 rounded-lg border border-slate-300 focus:ring-2 focus:ring-primary focus:border-primary outline-none transition text-slate-800" readonly>
+                        </div>
+                        <div class="mb-5">
+                            <label for="email" class="block text-sm font-medium text-slate-700 mb-2">อีเมลของคุณ</label>
+                            <input type="email" id="email" name="email" value="69319093011@utc.ac.th" class="w-full px-4 py-3 rounded-lg border border-slate-300 focus:ring-2 focus:ring-primary focus:border-primary outline-none transition text-slate-800" readonly>
+                        </div>
+                        <div class="mb-6">
+                            <label for="message" class="block text-sm font-medium text-slate-700 mb-2">ข้อความ</label>
+                            <textarea id="message" name="message" rows="4" class="w-full px-4 py-3 rounded-lg border border-slate-300 focus:ring-2 focus:ring-primary focus:border-primary outline-none transition resize-none text-slate-800" placeholder="พิมพ์ข้อความที่ต้องการส่งหาฉัน..." required></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-primary hover:bg-secondary text-white font-bold py-3 rounded-lg transition duration-300 shadow-md">
+                            <i class="fa-solid fa-paper-plane mr-2"></i> ส่งข้อความ
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-slate-900 text-slate-400 py-6 text-center text-sm border-t border-slate-800">
+        <p>© 2026 Nithikorn. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
